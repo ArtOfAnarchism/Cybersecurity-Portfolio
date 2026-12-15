@@ -160,7 +160,7 @@ ssh flag4@172.16.0.47
 
 I continued the enumeration from the authenticated SSH session as `flag4`.
 
-![SSH access as flag4](Screenshots/05-ssh-access.png)
+![SSH access as flag4](Screenshots/05-ssh-access.png.png)
 
 > **Credential hygiene:** Do not publish the recovered password in screenshots, terminal recordings, or this repository. Redact it anywhere it appears.
 
@@ -178,7 +178,7 @@ The search identified `/usr/bin/find` as a root-owned SUID binary.
 
 The SUID bit allows an executable to run with the effective user ID of its owner. Since this copy of `find` was owned by root, executing it through the SUID permission gave the process an effective UID of 0, even though the shell user was `flag4`.
 
-![SUID enumeration](Screenshots/06-suid-enumeration.png)
+![SUID enumeration](Screenshots/06-Suid-enumeration.png)
 
 ### Obtaining a root shell
 
