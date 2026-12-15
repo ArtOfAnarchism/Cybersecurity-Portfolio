@@ -223,7 +223,7 @@ With root access, I read the final flag:
 cat /root/thefinalflag.txt
 ```
 
-![Final flag](Screenshots/08-final-flag.png)
+![Final flag](Screenshots/08-root-and-final-flag.png)
 
 ---
 
