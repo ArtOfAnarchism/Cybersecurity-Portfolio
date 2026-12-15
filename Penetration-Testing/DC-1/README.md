@@ -121,7 +121,9 @@ exploit
 
 The exploit returned a shell running as the web-server account, `www-data`. This provided the initial foothold on the machine.
 
-![Drupalgeddon2 initial access](Screenshots/03-initial-access.png)
+![Drupal enumeration](Screenshots/03-drupal-enumeration.png)
+
+![Drupalgeddon2 initial access](Screenshots/04-initial-access.png)
 
 ## 3. Local enumeration
 
@@ -140,7 +142,7 @@ flag4:x:1001:1001:Flag4,,,:/home/flag4:/bin/bash
 
 This revealed the account's UID, home directory, and login shell. The account could then be targeted for SSH authentication.
 
-![Local user enumeration](Screenshots/04-user-enumeration.png)
+![Local user enumeration](Screenshots/07-user-enumeration.png)
 
 **Flag status:** I obtained Flag 1 during the lab. Flags 2 and 3 were not captured during this run, so I have not marked them as completed.
 
