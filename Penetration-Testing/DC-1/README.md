@@ -164,7 +164,7 @@ I continued the enumeration from the authenticated SSH session as `flag4`.
 
 ![SSH access as flag4](Screenshots/05-ssh-access.png.png)
 
-> **Credential hygiene:** Do not publish the recovered password in screenshots, terminal recordings, or this repository. Redact it anywhere it appears.
+
 
 ## 5. Privilege escalation — SUID find
 
