@@ -111,10 +111,10 @@ I saved the usernames in `wp-creds.txt` for the password audit.
 
 ### Generating a custom wordlist with CeWL
 
-The hint on the Flag page suggested that useful passwords could be found in the website's own content. I used CeWL to crawl the site to a link depth of five and save extracted words:
+The hint on the Flag page suggested that useful passwords could be found in the website's own content. I used CeWL to crawl the Flag page URL to a link depth of five and save extracted words:
 
 ```bash
-cewl -d 5 -w cewlfile.txt http://dc-2
+cewl -d 5 -w cewlfile.txt http://dc-2/index.php/flag/s
 ```
 
 ![Custom wordlist generation](Screenshots/06-custom-wordlist-generation.png)
