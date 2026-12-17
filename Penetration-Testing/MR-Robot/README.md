@@ -63,30 +63,21 @@ I used DIRB to look for common directories and files:
 dirb http://172.16.0.21/
 ```
 
-DIRB makes requests using entries from a wordlist and reports paths that respond. Its results included `/robots.txt` and WordPress-related paths such as `/wp-login`.
+DIRB makes requests using entries from a wordlist and reports paths that respond. The saved output includes `/robots.txt`, `/wp-login`, `/wp-admin/`, and other WordPress-related paths.
 
-I then inspected the site's robots file:
+![DIRB directory enumeration output](Screenshots/04-robots-txt.png)
+
+I then inspected the robots file:
 
 ```bash
 curl http://172.16.0.21/robots.txt
 ```
 
-The file listed `fsocity.dic` and `key-1-of-3.txt`. A robots.txt file is intended to give crawlers guidance; it is not an access-control mechanism.
+The saved output shows the entries `fsocity.dic` and `key-1-of-3.txt`. A robots.txt file is intended to give crawlers guidance; it is not an access-control mechanism.
 
-![DIRB results and discovered paths](Screenshots/04-robots-txt.png)
+![robots.txt entries](Screenshots/05-first-flag.png)
 
-### 2.3 Retrieving the first flag
-
-I requested the exposed flag file:
-
-```bash
-curl http://172.16.0.21/key-1-of-3.txt
-```
-
-- `curl` requests the resource from the web server and prints the response body.
-- The file was accessible directly through the web root, so authentication was not required.
-
-![First flag](Screenshots/05-first-flag.png)
+The screenshots confirm that the first flag's filename was discovered through `robots.txt`. They do not show the contents returned by requesting `/key-1-of-3.txt`, so I have not presented the flag value as screenshot-verified evidence.
 
 ## 3. WordPress account discovery and access
 
@@ -369,7 +360,7 @@ cat key-3-of-3.txt
 
 | Flag | How it was obtained |
 |---|---|
-| Key 1 | Retrieved the exposed `key-1-of-3.txt` file from the web server after finding it referenced in `robots.txt`. |
+| Key 1 | The `key-1-of-3.txt` path was discovered in `robots.txt`. The saved screenshot shows the filename, not the flag contents. |
 | Key 2 | Read the weak MD5 hash, recovered the `robot` password, upgraded the shell to a PTY, switched to `robot`, and read the file. |
 | Key 3 | Used the root-owned SUID Nmap binary to spawn a shell with effective UID 0, then read the file in `/root`. |
 
