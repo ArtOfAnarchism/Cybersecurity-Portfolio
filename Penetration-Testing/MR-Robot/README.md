@@ -6,17 +6,20 @@ A walkthrough of my practical work on the **Mr. Robot: 1** VulnHub machine. The 
 
 ## Lab details
 
-| Item | Value |
+| Item | Details |
 |---|---|
-| Target | Mr. Robot: 1 |
+| Platform | VulnHub — Mr. Robot: 1 |
+| Target | Mr. Robot: 1 virtual machine |
 | Target IP during this run | `172.16.0.21` |
-| Attacker | Parrot Linux |
-| Attacker IP used by the reverse-shell payload | `172.16.0.2` |
-| Reverse-shell listener port | `4433` |
+| Attacker IP during this run | `172.16.0.2` |
+| Attacker OS | Parrot Linux |
+| Main service verified in this run | HTTP (80) |
 | Web application | WordPress |
-| Evidence | [Screenshots](Screenshots/) |
+| Initial access | WordPress theme editor to reverse shell as `daemon` |
+| Privilege escalation | Root-owned SUID `/usr/local/bin/nmap` |
+| Reverse-shell listener port | `4433` |
 
-The IP addresses above are specific to this run. They may differ if the virtual machines are restarted or connected to another lab network.
+The IP addresses and listener port above are specific to this run. They may differ if the virtual machines are restarted or connected to another lab network. A separate port-scan screenshot was not saved, so this table lists only the HTTP service verified by the captured web-enumeration evidence.
 
 ## 1. Reconnaissance
 
