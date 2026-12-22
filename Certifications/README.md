@@ -1,12 +1,11 @@
 # Certifications & Course Credentials
 
-This section records cybersecurity and IT courses completed through Cisco Networking Academy.
+This section lists courses completed through Cisco Networking Academy. The original certificate PDFs are included below.
 
-| Course | Issuer | Status | Completion date |
+| Course | Issuer | Status | Certificate |
 |---|---|---|---|
-| Introduction to Cybersecurity | Cisco Networking Academy | Completed | 22 December 2026 |
-| Networking | Cisco Networking Academy | Completed | Not specified |
-| Hardware | Cisco Networking Academy | Completed | Not specified |
+| Introduction to Cybersecurity | Cisco Networking Academy | Completed — 22 December 2026 | [View certificate](Introduction_to_Cybersecurity_certificate.pdf) |
+| Networking Basics | Cisco Networking Academy | Completed | [View certificate](Networking_Basics_certificate.pdf) |
+| Computer Hardware Basics | Cisco Networking Academy | Completed | [View certificate](Computer_Hardware_Basics_certificate.pdf) |
 
-These are course-completion credentials, not professional certification exams. Certificate files and verification links will be added alongside each entry when available.
-
+**Note:** These are course-completion credentials issued by Cisco Networking Academy. They should not be presented as professional certification exams such as CCNA or CompTIA Security+.
