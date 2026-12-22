@@ -13,6 +13,10 @@ This repository documents my learning journey through hands-on labs, practical e
 - **Penetration Testing:** Reconnaissance, vulnerability identification, exploitation and privilege escalation.
 - **Security Research:** Understanding vulnerabilities, attack techniques and defensive measures.
 
+## Certifications & Course Credentials
+
+I have completed three Cisco Networking Academy courses covering computer hardware, networking and introductory cybersecurity. See [Certifications](Certifications/README.md) for the course list.
+
 ## Practical Labs
 
 | Lab | Platform | Focus |
