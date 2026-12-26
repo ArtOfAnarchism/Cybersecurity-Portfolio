@@ -51,7 +51,7 @@ The scan identified the DC-3 machine at `172.16.0.14`.
 I performed a full TCP port scan with service and version detection:
 
 ```bash
-sudo nmap -p- -A -T4 172.16.0.14
+sudo nmap -Pn -T5 -A -p- 172.16.0.14
 ```
 
 The scan identified HTTP on port 80. The web server was Apache 2.4.18 running on Ubuntu.
