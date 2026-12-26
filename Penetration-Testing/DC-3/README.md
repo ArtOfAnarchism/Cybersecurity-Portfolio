@@ -39,7 +39,7 @@ A boot2root lab covering network reconnaissance, Joomla enumeration, authenticat
 I scanned the isolated lab subnet to identify active hosts:
 
 ```bash
-sudo nmap -sn -T4 172.16.0.0/24
+sudo nmap -Pn 172.16.0.0/24
 ```
 
 The scan identified the DC-3 machine at `172.16.0.14`.
