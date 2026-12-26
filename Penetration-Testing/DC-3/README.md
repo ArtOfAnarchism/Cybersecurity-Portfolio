@@ -153,15 +153,13 @@ I compiled the exploit on the target so it could run in the machine's environmen
 
 ![Exploit compilation](Screenshots/14_compiling.png)
 
-### Executing the exploit
+### Executing the exploit and The flag
 
-After compilation, I executed the exploit. It successfully elevated the session to root.
+After compilation, I executed the exploit. It successfully elevated the session to root. and found flag in /root
 
 ![Privilege escalation and final flag](Screenshots/15_privilege-escalation-theflag.png)
 
-## 6. Final result
 
-The final screenshot shows successful privilege escalation and access to the DC-3 final flag.
 
 ---
 
