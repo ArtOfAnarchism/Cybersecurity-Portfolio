@@ -157,7 +157,7 @@ I compiled the exploit on the target so it could run in the machine's environmen
 
 After compilation, I executed the exploit. It successfully elevated the session to root.
 
-![Privilege escalation and final flag](Screenshots/15-privilege-escalation-theflag.png)
+![Privilege escalation and final flag](Screenshots/15_privilege-escalation-theflag.png)
 
 ## 6. Final result
 
